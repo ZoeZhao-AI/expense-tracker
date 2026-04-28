@@ -6,7 +6,10 @@
       "Bash(python3:*)",
       "Bash(.venv/bin/python:*)",
       "Bash(.venv/bin/pip show:*)",
-      "Bash(.venv/bin/pip uninstall:*)"
+      "Bash(.venv/bin/pip uninstall:*)",
+      "Bash(.venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000)",
+      "Bash(curl -s http://127.0.0.1:8000/api/health)",
+      "Bash(curl -s -X POST http://127.0.0.1:8000/api/auth/register -H 'Content-Type: application/json' -d '{\"name\":\"Test Admin\",\"email\":\"admin@test.com\",\"password\":\"secret123\"}')"
     ]
   }
 }
