@@ -4,7 +4,9 @@
       "Bash(python3 -m venv .venv)",
       "Bash(.venv/bin/pip install:*)",
       "Bash(python3:*)",
-      "Bash(.venv/bin/python:*)"
+      "Bash(.venv/bin/python:*)",
+      "Bash(.venv/bin/pip show:*)",
+      "Bash(.venv/bin/pip uninstall:*)"
     ]
   }
 }
